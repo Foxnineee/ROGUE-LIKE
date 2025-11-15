@@ -1,0 +1,93 @@
+# ================
+# UNITY GENERATED
+# ================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+Recordings/
+
+# Mecanismo de paquetes
+Library/PackageCache/
+
+# Cache del shader
+[Ll]ibrary/ShaderCache/
+
+# Colab
+.collab/
+
+# ================
+# ARCHIVOS DE SISTEMA
+# ================
+# macOS
+.DS_Store
+*.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ================
+# UNITY ASSETS
+# ================
+*.unitypackage
+
+# ================
+# VISUAL STUDIO / RIDER
+# ================
+.vs/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+*.dotSettings
+
+# ================
+# TEXTMESH PRO
+# ================
+TextMesh Pro/*.asset
+
+# ================
+# MISC
+# ================
+ExportedObj/
+.consulo/
+*.apk
+*.aab
+*.unityproj
+*.manifest
+*.crash
+*.orig
+*.swp
+
+# ================
+# BUILDS MÓVILES
+# ================
+*/[Aa]ndroid/
+*/[Ii]OS/
+
+# ================
+# ADDRESSABLES
+# ================
+/[Aa]ssets/[Aa]ddressableAssetsData/*
+!/Assets/AddressableAssetsData/*.asset
